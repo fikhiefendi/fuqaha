@@ -1,7 +1,8 @@
-# 2026-11-18: 0 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8747 değişmedi
+# 2026-11-22: 1 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8747 değişmedi
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 734537 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 737140 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 ali-2023 <= 738799 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 ali-2023 <= 841379 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 eser-16-nodate <= 875645 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 eser-16-nodate <= 901510 [+—; tür tez-yl→tez-doktora]
+YENİ yurtsever-velid-baci-2026 <= 1032737 Ebu'l-Velîd el-Bâcî'nin Nesh Anlayışı (İhkâmu'l-fusûl Fî Ahkâmi'l-usûl Eseri Bağlamında)
