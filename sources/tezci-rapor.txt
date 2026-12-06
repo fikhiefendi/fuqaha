@@ -1,10 +1,7 @@
-# 2026-12-02: 3 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8748 değişmedi
+# 2026-12-06: 0 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8751 değişmedi
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 734537 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 737140 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 ali-2023 <= 738799 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 ali-2023 <= 841379 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 eser-16-nodate <= 875645 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 eser-16-nodate <= 901510 [+—; tür tez-yl→tez-doktora]
-YENİ aksakal-erzurum-muftulugu-2026 <= 1032762 Erzurum İl Müftülüğü Arşivi'nde Bulunan Taş Baskı Eserlerin Kataloglanması
-YENİ zreg-2026 <= 1032922 العلاقة الديناميكية بين أسعار الأسهم الإسلامية وتغيرات أسعار الصرف: دراسة تحليلية
-YENİ demirtas-nikah-oncesi-2026 <= 1033075 Nikâh Öncesi Ödemeler ve Mehir İlişkisine Dair 16-18. Yüzyıl Osmanlı Fetvâ Mecmualarına Ya
