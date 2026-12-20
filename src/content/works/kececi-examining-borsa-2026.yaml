@@ -1,0 +1,17 @@
+type: "tez-yl"
+title: "Examining Borsa Istanbul Participation Index Volatility with Macroeconomic Drivers Using the MIDAS Approach"
+titleTranslation: {"tr": "Borsa İstanbul Katılım Endeksi volatilitesinin makroekonomik belirleyicilerinin MIDAS yaklaşımı ile incelenmesi"}
+authors: ["Keçeci, İbrahim"]
+language: "en"
+year: 2026
+university: "Marmara Üniversitesi, Sosyal Bilimler Enstitüsü"
+city: "İstanbul"
+department: "İktisat Ana Bilim Dalı / İktisat (ingilizce) Bilim Dalı"
+advisors: ["Umurcan Polat"]
+topics: ["İslam iktisadı"]
+url: "https://tez.yok.gov.tr/UlusalTezMerkezi/tezDetay.jsp?id=eduf7PIVTnwxpF8PH8KJzA"
+fullText: "https://tez.yok.gov.tr/UlusalTezMerkezi/TezGoster?key=5T1_CZ5-UGb9QCmoURec4PVuybFNnEAkTE8F8NN4yFXolINs72PnFl36VCZ0r4Sw"
+abstract: "This thesis examines the macroeconomic determinants of the long-run volatility of the BIST Participation 50 Index over the period from August 2014 to December 2025. The study is motivated by the view that participation indices may display risk dynamics that differ from those of conventional market indices as a result of the financial and sectoral screening criteria used in selecting constituent firms and the relatively low-leverage characteristics of the firms included in these indices. Within this framework, the primary objective is to identify the macroeconomic factors that influence the volatility of the index. To this end, six macroeconomic variables are employed: the country risk premium (CDS), inflation, the exchange rate, the commercial loan interest rate, the real sector confidence index, and the industrial production index. The GARCH-MIDAS and asymmetric GJR-GARCH-MIDAS models are utilized to combine daily stock returns with monthly macroeconomic data, and a standard GARCH(1,1) model is also estimated as a conventional volatility measure. The empirical findings indicate that CDS, inflation, and the exchange rate have a positive and statistically significant effect on volatility. Furthermore, the asymmetric model identifies a significant leverage effect in all specifications and provides a better overall fit. The results suggest that the volatility of the index is primarily driven by macro-financial risk factors, while real-economy indicators do not possess systematic explanatory power. An additional contribution of the study is the construction of a consistent and extended data series by integrating the BMD and Borsa Istanbul periods, thereby enabling a comprehensive long-term analysis."
+yokId: 1034490
+origin: otomatik
+addedAt: 2026-12-20

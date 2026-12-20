@@ -99,6 +99,7 @@ LINK	kerhi	ebul-hasan-ubeydullah-b-el-huseyin-el-kerhi	encakar-kerhi-muhtasar-20
 LINK	zenduvisti	zahid-yahya-b-ali-ez-zenduvisti	er-hanefi-fakihi-2022	Hanefi Fakihi Hüseyn Bin Yahya Zendüvisti'nin Fıkıhtaki Yeri
 SKIP kunya	muzaffer	radiyyuddin-abdullah-b-el-muzaffer	erdem-ebul-muzaffer-2022	Ebu'l-Muzaffer es-Sem‘ânî’nin "el-Kavâtıu'l-Edillesi’nde Ebû Zeyd ed-Debûsî’ye Yönelttiği Tenkitlerin Fıkıh Usulü Açısından Tahlili
 LINK	mevsili	mecduddin-ebul-fazl-abdullah-b-mahmud-el-mevsili	erdem-mevsili-muhtar-2017	Mevsılî'nin Muhtar Adlı Eserinin Kitabü'n-nikah ile Feraiz Bölümleri Arasındaki İmameyn'e Yapılan Atıfların Tesbit ve Değerlendirilmesi
+LINK	serahsi	semsuleimme-ebu-bekir-muhammed-b-ahmed-es-serahsi	erdogan-serahsi-mebsut-2026	Serahsî'nin Mebsût İsimli Eserinde Ceza Hukuku Özelinde İmam Şâfiî'ye Nisbet Edilen Görüşlerin Tesbiti ve Değerlendirilmesi
 LINK	zemahseri	carullah-ebul-kasim-mahmud-b-omer-ez-zemahseri	erken-carperdi-mugni-2021	Çarperdî'nin el-Muğnî Adlı Eseri ile Zemahşerî'nin el-Enmûzec Adlı Eserinin Karşılaştırmalı Analizi
 LINK	cessas	ebu-bekir-ahmed-b-ali-er-razi-el-cessas	erkilet-bekir-cessas-2025	Ebû Bekir el-Cessâs'ın Tahsis Anlayışı ve Fürû Fıkha Tatbiki
 LINK	cessas	ebu-bekir-ahmed-b-ali-er-razi-el-cessas	erkmen-arap-dilinde-2021	Arap Dilinde Harfi Cerler ve Ahkâm Ayetlerinde Manaya Etkisi: Cessâs Örneği
