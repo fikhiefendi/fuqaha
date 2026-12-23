@@ -1,29 +1,11 @@
-# 2026-12-20: 22 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8751 değişmedi
+# 2026-12-23: 4 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8773 değişmedi
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 734537 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 737140 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 ali-2023 <= 738799 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 ali-2023 <= 841379 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 eser-16-nodate <= 875645 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 eser-16-nodate <= 901510 [+—; tür tez-yl→tez-doktora]
-YENİ karatas-muhammed-sefi-2026 <= 1033342 Muhammed Şefî' Dîyûbendî ve Fıkıhçılığı
-YENİ turung-katilim-finansi-2026 <= 1033431 Katılım Finansı İlkelerine Uygun Olmayan İşlemlere Destek Olmanın Fıkhi Analizi: Teminat M
-YENİ boz-cihadi-selefiligin-2026 <= 1033454 Cihadi Selefiliğin İbn Teymiyye'nin Moğol Fetvalarında Algılanma Biçimi: Abdüsselam Ferec 
-YENİ shajahan-mesnevi-baris-2026 <= 1033458 Mesnevî'de Barış Düşüncesi: Mevlânâ'nın Çatışma Çözümü ve Toplumsal Uyum Anlayışının Johan
-YENİ atabey-turkiye-katilim-2026 <= 1033593 Türkiye’de Katılım Bankacılığı ve Üniversite Öğrencilerinin Katılım Bankacılığına Yönelik 
-YENİ erdogan-serahsi-mebsut-2026 <= 1033624 Serahsî'nin Mebsût İsimli Eserinde Ceza Hukuku Özelinde İmam Şâfiî'ye Nisbet Edilen Görüşl
-YENİ sayar-aile-yapisindaki-2026 <= 1033754 Aile Yapısındaki Değişimin Sosyal Refah Üzerindeki Etkisi: Seçili Müslüman Nüfuslu Ülkeler
-YENİ narince-turkiye-katilim-2026 <= 1033768 Türkiye'de Katılım Bankacılığı ve Katılım Bankacılığının Gelişimi Üzerine Nitel Bir Araştı
-YENİ aydin-dijital-donusum-2026 <= 1033785 Dijital Dönüşüm Çerçevesinde E-bankacılık Hizmetlerinin Değerlendirilmesi: Katılım Bankala
-YENİ saglam-gunumuz-islam-2026 <= 1033811 Günümüz İslam Dünyasında Fetva Heyetlerinin Kadın ve Aile Sorunlarına Yaklaşımları
-YENİ bozogullari-islam-iktisadi-2026 <= 1033830 İslam İktisadı ve İşlem Maliyetleri İlişkisi: MÜSİAD Üyeleri Özelinde Bir İnceleme
-YENİ ndiaye-musareke-sozlesmesinin-2026 <= 1033951 Müşâreke Sözleşmesinin Fransa'daki Malili Soninke Göçmenleri Üzerindeki Etkisi
-YENİ tasci-abidin-fetva-2026 <= 1033989 İbn Âbidîn’de Fetva Usulü ve Örf Düşüncesi: Meşruiyet Arayışı Bağlamında Bir Yeniden Konum
-YENİ yalcin-numarali-ayintab-2026 <= 1033996 138 Numaralı Ayıntâb Şer'iyye Sicili'nin Transkripsiyonu ve Değerlendirilmesi ( H. 1220-12
-YENİ aslan-viii-yuzyil-2026 <= 1034134 VIII/XIV. Yüzyıl el-Hidâye Şerhlerinde Şart Muhayyerliği Tartışmaları
-YENİ urkmez-tefsir-tarihi-2026 <= 1034191 Tefsir Tarihi Yazımı Açısından Cevdet Bey'in Tefsir Tarihi ile Goldziher'in İslam Tefsir E
-YENİ kayis-miras-hukumlerinin-2026 <= 1034242 Mîras Hükümlerinin Rivâyet ve Dirâyet Tefsiri Bağlamında Yorumu: Nesefî ve Kurtubî Örneği
-YENİ zeyrek-ahmed-hilmi-2026 <= 1034327 Ahmed Hilmi Koğî'nin Fıkhî Görüşleri
-YENİ reis-islam-hukukunda-2026 <= 1034371 İslam Hukukunda Mechûlü'n-nesebin Hükümleri
-YENİ kececi-examining-borsa-2026 <= 1034490 Examining Borsa Istanbul Participation Index Volatility with Macroeconomic Drivers Using t
-YENİ mahamoudou-sahra-alti-2026 <= 1034638 Sahra Altı Afrika'da İslami Bankacılığın Ekonomik Büyüme Üzerindeki Etkisi: Fırsatlar ve Z
-YENİ ic-maturidi-vilatu-2026 <= 1034735 Mâtüridî'nin Te'vîlâtü'l-Kur'ân'ında İslam Borçlar Hukuku Alanındaki Görüşleri
+YENİ atik-yapisik-ikizlerin-2026 <= 1034760 Yapışık İkizlerin Fıkhi Statüsü: İslam Hukukunun Temel Alanlarında Sistematik Bir Değerlen
+YENİ tasoluk-mesail-fikhiye-2026 <= 1034789 Mesâil-i Fıkhiye (Vr.3b-54b) Giriş-inceleme-metin-dizinler-tıpkıbasım
+YENİ bulutlu-temsil-hukuku-2026 <= 1034847 Temsil Hukuku Nazariyesi ve 15-16. Asır Bursa Şer'iyye Sicillerinde Tatbiki
+YENİ sabanlioglu-2026 <= 1034880 أثر القصص القرآني في ترسيخ الضروريات الخمس دراسة بلاغية دلالية (أولو العزم من الرسل نموذجً
