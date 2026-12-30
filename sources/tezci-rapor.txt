@@ -1,8 +1,7 @@
-# 2026-12-27: 1 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8777 değişmedi
+# 2026-12-30: 0 yeni, 0 tamamlandı, 6 tür düzeltildi, 0 çıkarıldı, 8778 değişmedi
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 734537 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 sahin-baskanlik-sisteminin-2022 <= 737140 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 ali-2023 <= 738799 [+—; tür tez-doktora→tez-yl]
-YENİ ibrahim-1166-2022 <= 786814 إطباق الأطباق لشيخ الإسلام محمد أسعد بن إبراهيم العلائية وي، الرومي، ت 1166ه) دراسة وتحقيق
 TAMAMLANDI 1.00 ali-2023 <= 841379 [+—; tür tez-yl→tez-doktora]
 TAMAMLANDI 1.00 eser-16-nodate <= 875645 [+—; tür tez-doktora→tez-yl]
 TAMAMLANDI 1.00 eser-16-nodate <= 901510 [+—; tür tez-yl→tez-doktora]
